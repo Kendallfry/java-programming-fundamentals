@@ -1,0 +1,6 @@
+Alex Sample assistant 51000.00
+Casey Sample assistant 55000.00
+Jordan Sample associate 68000.00
+Morgan Sample associate 72000.00
+Riley Sample full 89000.00
+Taylor Sample full 93000.00
