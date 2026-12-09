@@ -1,6 +1,6 @@
 # Java Programming Fundamentals
 
-Console programs from my CIS 144 Intro to Java course. I wrote and ran these exercises in an online debugger. They cover arithmetic, conditionals, loops, methods, classes, and file and text processing.
+Console programs from my CIS 144 Intro to Java course. I wrote and ran these exercises in an online debugger. They cover arithmetic, conditionals, loops, methods, classes, and file and text processing. All exercises come from chapters 1 - 12 of Introduction to Java Programming, Includes Data Structures, Eleventh Edition, Y. Daniel Liang.
 
 ## Run an exercise
 
